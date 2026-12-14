@@ -4,15 +4,15 @@
       "page_id": "1065551069968804",
       "page_name": "Հետաքրքիր Պատմություններ",
       "enabled": true,
-      "last_post_at": "2026-12-14T03:32:46.926Z",
-      "last_media_id": "flappy_ad_dog_2253.mp4",
-      "last_caption_id": "cap_088",
-      "last_success_at": "2026-12-14T03:32:46.926Z",
+      "last_post_at": "2026-12-14T04:02:16.354Z",
+      "last_media_id": "block_puzzle_ad_dog_2229.mp4",
+      "last_caption_id": "cap_093",
+      "last_success_at": "2026-12-14T04:02:16.354Z",
       "last_error": null,
-      "total_posts": 4064,
-      "last_game": "game2",
+      "total_posts": 4065,
+      "last_game": "game1",
       "last_flappy_video": "flappy_ad_dog_2253.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1261572070372241": {
       "page_id": "1261572070372241",
@@ -22,11 +22,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_058",
       "last_success_at": "2026-12-14T03:33:01.417Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4066,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1010279908836025": {
       "page_id": "1010279908836025",
@@ -48,11 +48,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_099",
       "last_success_at": "2026-12-14T03:33:17.050Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4067,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
     },
     "1081652578373833": {
       "page_id": "1081652578373833",
@@ -62,11 +62,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_031",
       "last_success_at": "2026-12-14T03:33:37.101Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4066,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "941948625677476": {
       "page_id": "941948625677476",
@@ -90,11 +90,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_062",
       "last_success_at": "2026-12-14T03:33:51.817Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4067,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
     },
     "1025467117317668": {
       "page_id": "1025467117317668",
@@ -104,11 +104,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_047",
       "last_success_at": "2026-12-14T03:34:09.173Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4066,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1023729887487860": {
       "page_id": "1023729887487860",
@@ -132,11 +132,11 @@
       "last_media_id": "flappy_ad_capybara_2308.mp4",
       "last_caption_id": "cap_009",
       "last_success_at": "2026-12-14T03:34:27.079Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4066,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1044570355399595": {
       "page_id": "1044570355399595",
@@ -146,9 +146,9 @@
       "last_media_id": null,
       "last_caption_id": null,
       "last_success_at": null,
-      "last_error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям.",
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 0,
-      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
+      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
     },
     "1015023978356570": {
       "page_id": "1015023978356570",
@@ -172,11 +172,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_039",
       "last_success_at": "2026-12-14T03:35:16.323Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4065,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "955889374282401": {
       "page_id": "955889374282401",
@@ -186,9 +186,9 @@
       "last_media_id": null,
       "last_caption_id": null,
       "last_success_at": null,
-      "last_error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям.",
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 0,
-      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
+      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
     },
     "967869283082164": {
       "page_id": "967869283082164",
@@ -212,11 +212,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_073",
       "last_success_at": "2026-12-14T03:36:12.074Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4065,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "980891351776683": {
       "page_id": "980891351776683",
@@ -226,11 +226,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_029",
       "last_success_at": "2026-12-14T03:36:30.467Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4064,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1029051096955450": {
       "page_id": "1029051096955450",
@@ -254,11 +254,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_023",
       "last_success_at": "2026-12-14T03:36:45.022Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4065,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "972279415972899": {
       "page_id": "972279415972899",
@@ -268,11 +268,11 @@
       "last_media_id": "flappy_ad_dog_2253.mp4",
       "last_caption_id": "cap_094",
       "last_success_at": "2026-12-14T03:37:03.358Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4063,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_dog_2253.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1041013719091165": {
       "page_id": "1041013719091165",
@@ -296,11 +296,11 @@
       "last_media_id": "flappy_ad_capybara_2308.mp4",
       "last_caption_id": "cap_021",
       "last_success_at": "2026-12-14T03:37:24.682Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4063,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "981754708359714": {
       "page_id": "981754708359714",
@@ -310,11 +310,11 @@
       "last_media_id": "flappy_ad_capybara_2308.mp4",
       "last_caption_id": "cap_030",
       "last_success_at": "2026-12-14T03:37:43.894Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4062,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1026989580492051": {
       "page_id": "1026989580492051",
@@ -338,11 +338,11 @@
       "last_media_id": "flappy_ad_capybara_2308.mp4",
       "last_caption_id": "cap_040",
       "last_success_at": "2026-12-14T03:38:00.403Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4063,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1013596608500462": {
       "page_id": "1013596608500462",
@@ -352,11 +352,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_069",
       "last_success_at": "2026-12-14T03:38:22.286Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4062,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1003689749492949": {
       "page_id": "1003689749492949",
@@ -380,11 +380,11 @@
       "last_media_id": "flappy_ad_capybara_2308.mp4",
       "last_caption_id": "cap_016",
       "last_success_at": "2026-12-14T03:38:37.172Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4063,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1028439447014510": {
       "page_id": "1028439447014510",
@@ -394,11 +394,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_085",
       "last_success_at": "2026-12-14T03:38:56.698Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4062,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "906871965852313": {
       "page_id": "906871965852313",
@@ -420,11 +420,11 @@
       "last_media_id": "flappy_ad_capybara_2308.mp4",
       "last_caption_id": "cap_050",
       "last_success_at": "2026-12-14T03:39:14.048Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4063,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "976336998902044": {
       "page_id": "976336998902044",
@@ -434,11 +434,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_070",
       "last_success_at": "2026-12-14T03:39:33.536Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4062,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "898082573399487": {
       "page_id": "898082573399487",
@@ -462,11 +462,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_097",
       "last_success_at": "2026-12-14T03:39:49.617Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1019171044609911": {
       "page_id": "1019171044609911",
@@ -476,11 +476,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_099",
       "last_success_at": "2026-12-14T03:40:10.603Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "994685927058225": {
       "page_id": "994685927058225",
@@ -504,11 +504,11 @@
       "last_media_id": "flappy_ad_dog_2253.mp4",
       "last_caption_id": "cap_046",
       "last_success_at": "2026-12-14T03:40:28.622Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_dog_2253.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "971929612675846": {
       "page_id": "971929612675846",
@@ -518,11 +518,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_002",
       "last_success_at": "2026-12-14T03:40:44.157Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4060,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "969864446213380": {
       "page_id": "969864446213380",
@@ -546,11 +546,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_051",
       "last_success_at": "2026-12-14T03:41:05.158Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1011810412013184": {
       "page_id": "1011810412013184",
@@ -560,11 +560,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_059",
       "last_success_at": "2026-12-14T03:41:25.048Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1015641344967912": {
       "page_id": "1015641344967912",
@@ -588,11 +588,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_074",
       "last_success_at": "2026-12-14T03:41:44.209Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "934080953130911": {
       "page_id": "934080953130911",
@@ -602,11 +602,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_060",
       "last_success_at": "2026-12-14T03:42:01.803Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "934176896453645": {
       "page_id": "934176896453645",
@@ -630,11 +630,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_023",
       "last_success_at": "2026-12-14T03:42:20.746Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1026560763869287": {
       "page_id": "1026560763869287",
@@ -644,11 +644,11 @@
       "last_media_id": "flappy_ad_otter_2310.mp4",
       "last_caption_id": "cap_046",
       "last_success_at": "2026-12-14T03:42:37.364Z",
-      "last_error": null,
+      "last_error": "Meta Error (1): An unknown error occurred",
       "total_posts": 4061,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1001537396372542": {
       "page_id": "1001537396372542",
@@ -708,1128 +708,6 @@
     }
   },
   "history": [
-    {
-      "id": "post_1794628906520_e6zab",
-      "page_id": "1065551069968804",
-      "page_name": "Հետաքրքիր Պատմություններ",
-      "timestamp": "2026-11-14T04:01:46.520Z",
-      "fb_post_id": "1080620541690638",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_040",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794628924125_ut0oh",
-      "page_id": "1261572070372241",
-      "page_name": "Block Puzzle: Block Royale",
-      "timestamp": "2026-11-14T04:02:04.125Z",
-      "fb_post_id": "1928533911647628",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_026",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794628940108_duni0",
-      "page_id": "1046502328538724",
-      "page_name": "Интересные истории",
-      "timestamp": "2026-11-14T04:02:20.108Z",
-      "fb_post_id": "1344947157639998",
-      "media_filename": "block_puzzle_ad_dog_2223.mp4",
-      "caption_id": "cap_030",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794628957692_x5mlu",
-      "page_id": "1081652578373833",
-      "page_name": "Sona Hovsepyan photography ",
-      "timestamp": "2026-11-14T04:02:37.692Z",
-      "fb_post_id": "3468665566638730",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_004",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794628972427_6t7ig",
-      "page_id": "1007616745768998",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-14T04:02:52.427Z",
-      "fb_post_id": "1133745829027654",
-      "media_filename": "block_puzzle_ad_dog_2223.mp4",
-      "caption_id": "cap_018",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794628989802_bmze1",
-      "page_id": "1025467117317668",
-      "page_name": "Интересные Новости",
-      "timestamp": "2026-11-14T04:03:09.802Z",
-      "fb_post_id": "1468794091862794",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_063",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629007932_wj64m",
-      "page_id": "1010457232146746",
-      "page_name": "News USA",
-      "timestamp": "2026-11-14T04:03:27.932Z",
-      "fb_post_id": "1462066089448613",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_097",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629044496_oo1a4",
-      "page_id": "1044570355399595",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-14T04:04:04.496Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2232.mp4",
-      "caption_id": "cap_030",
-      "status": "FAILED",
-      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
-    },
-    {
-      "id": "post_1794629059282_mcfq6",
-      "page_id": "1063747036814448",
-      "page_name": "NewsFrance",
-      "timestamp": "2026-11-14T04:04:19.282Z",
-      "fb_post_id": "1895171101509169",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_083",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629092794_nuss3",
-      "page_id": "955889374282401",
-      "page_name": "News USA",
-      "timestamp": "2026-11-14T04:04:52.794Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2232.mp4",
-      "caption_id": "cap_017",
-      "status": "FAILED",
-      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
-    },
-    {
-      "id": "post_1794629106741_cm90j",
-      "page_id": "992311910635065",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-14T04:05:06.741Z",
-      "fb_post_id": "1672003821043980",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_034",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629123932_ltpas",
-      "page_id": "980891351776683",
-      "page_name": "NewsFrance",
-      "timestamp": "2026-11-14T04:05:23.932Z",
-      "fb_post_id": "2097272787656977",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_060",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629142687_o44z2",
-      "page_id": "967202876485164",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-14T04:05:42.687Z",
-      "fb_post_id": "1545817810715067",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_091",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629156710_hpoqj",
-      "page_id": "972279415972899",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-14T04:05:56.710Z",
-      "fb_post_id": "1661671215341292",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_075",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629174606_mski7",
-      "page_id": "956483270889278",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-14T04:06:14.606Z",
-      "fb_post_id": "1108974968642590",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_008",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629189558_pq734",
-      "page_id": "981754708359714",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-14T04:06:29.558Z",
-      "fb_post_id": "2460282754710123",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_014",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629204609_r4abl",
-      "page_id": "1049972611526514",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-14T04:06:44.609Z",
-      "fb_post_id": "2310621339720181",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_020",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629217287_epq4j",
-      "page_id": "1013596608500462",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-14T04:06:57.287Z",
-      "fb_post_id": "1407063624559693",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_029",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629233769_n1jqf",
-      "page_id": "986803337854211",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-14T04:07:13.769Z",
-      "fb_post_id": "2180529739523562",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_014",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629249366_wtbqs",
-      "page_id": "1028439447014510",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-14T04:07:29.366Z",
-      "fb_post_id": "1139181672317899",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_080",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629262702_xycjn",
-      "page_id": "999052209960184",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-14T04:07:42.702Z",
-      "fb_post_id": "1137479478689403",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_039",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629279169_1j363",
-      "page_id": "976336998902044",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-14T04:07:59.169Z",
-      "fb_post_id": "930807983388918",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_001",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629292896_9wug4",
-      "page_id": "1005746672623466",
-      "page_name": "News Germany",
-      "timestamp": "2026-11-14T04:08:12.896Z",
-      "fb_post_id": "1138291541986079",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_052",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629311589_x9s28",
-      "page_id": "1019171044609911",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-14T04:08:31.589Z",
-      "fb_post_id": "2591344888024043",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_003",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629331891_pyvqm",
-      "page_id": "1003187416210293",
-      "page_name": "News World",
-      "timestamp": "2026-11-14T04:08:51.891Z",
-      "fb_post_id": "1072365165821222",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_001",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629348273_rcnfo",
-      "page_id": "971929612675846",
-      "page_name": "News Germany",
-      "timestamp": "2026-11-14T04:09:08.273Z",
-      "fb_post_id": "2240001540274385",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_047",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629366578_kvc7f",
-      "page_id": "1059370087250374",
-      "page_name": "Armenian News",
-      "timestamp": "2026-11-14T04:09:26.578Z",
-      "fb_post_id": "1128462396212769",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_081",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629386661_0wlz6",
-      "page_id": "1011810412013184",
-      "page_name": "News World",
-      "timestamp": "2026-11-14T04:09:46.661Z",
-      "fb_post_id": "1907342400439590",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_006",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629399126_wc29z",
-      "page_id": "932708589935603",
-      "page_name": "News UK",
-      "timestamp": "2026-11-14T04:09:59.126Z",
-      "fb_post_id": "3305486773172895",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_043",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629417222_l1eun",
-      "page_id": "934080953130911",
-      "page_name": "Armenian News",
-      "timestamp": "2026-11-14T04:10:17.222Z",
-      "fb_post_id": "1655954649260297",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_005",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629437884_e6ygz",
-      "page_id": "659612323900011",
-      "page_name": "Vova",
-      "timestamp": "2026-11-14T04:10:37.884Z",
-      "fb_post_id": "1516790963703239",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_036",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629452601_z48mr",
-      "page_id": "1026560763869287",
-      "page_name": "News Uk",
-      "timestamp": "2026-11-14T04:10:52.601Z",
-      "fb_post_id": "2173016350755770",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_028",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629465946_la9hi",
-      "page_id": "1001537396372542",
-      "page_name": "Shoply Deals",
-      "timestamp": "2026-11-14T04:11:05.946Z",
-      "fb_post_id": "4653016235015320",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_081",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629481273_dbx34",
-      "page_id": "109018824655538",
-      "page_name": "St_family_shop",
-      "timestamp": "2026-11-14T04:11:21.272Z",
-      "fb_post_id": "1680594023523955",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_028",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629499464_mb2il",
-      "page_id": "1733439930249579",
-      "page_name": "NL International",
-      "timestamp": "2026-11-14T04:11:39.464Z",
-      "fb_post_id": "1621769979432050",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_031",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629512788_qgglq",
-      "page_id": "176102472989597",
-      "page_name": "Творческие идеи - Удобная жизнь",
-      "timestamp": "2026-11-14T04:11:52.788Z",
-      "fb_post_id": "29753850790948384",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_089",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794629523352_8rkzn",
-      "page_id": "1010279908836025",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-14T04:12:03.352Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_071",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629534982_st7dk",
-      "page_id": "941948625677476",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-14T04:12:14.982Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2229.mp4",
-      "caption_id": "cap_097",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629549481_2g19b",
-      "page_id": "1023729887487860",
-      "page_name": "News USA",
-      "timestamp": "2026-11-14T04:12:29.481Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2229.mp4",
-      "caption_id": "cap_045",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629564007_p4ajo",
-      "page_id": "1015023978356570",
-      "page_name": "News  UK",
-      "timestamp": "2026-11-14T04:12:44.007Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2232.mp4",
-      "caption_id": "cap_081",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629573503_3n7ui",
-      "page_id": "967869283082164",
-      "page_name": "News Germany ",
-      "timestamp": "2026-11-14T04:12:53.503Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2232.mp4",
-      "caption_id": "cap_066",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629582966_bsgu7",
-      "page_id": "1029051096955450",
-      "page_name": "newsFrance",
-      "timestamp": "2026-11-14T04:13:02.966Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2232.mp4",
-      "caption_id": "cap_011",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629598451_75rr7",
-      "page_id": "1041013719091165",
-      "page_name": "Armenian News",
-      "timestamp": "2026-11-14T04:13:18.451Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_cat_2254.mp4",
-      "caption_id": "cap_021",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629613972_yzidb",
-      "page_id": "1026989580492051",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-14T04:13:33.972Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_cat_2254.mp4",
-      "caption_id": "cap_097",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629622552_tpn4p",
-      "page_id": "1003689749492949",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-14T04:13:42.552Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2229.mp4",
-      "caption_id": "cap_076",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629632088_sy1op",
-      "page_id": "906871965852313",
-      "page_name": "Shoply Deals",
-      "timestamp": "2026-11-14T04:13:52.088Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2232.mp4",
-      "caption_id": "cap_049",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629645613_hrdvd",
-      "page_id": "898082573399487",
-      "page_name": "Shoply Deals",
-      "timestamp": "2026-11-14T04:14:05.613Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2229.mp4",
-      "caption_id": "cap_016",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629658086_r1zxf",
-      "page_id": "994685927058225",
-      "page_name": "News World",
-      "timestamp": "2026-11-14T04:14:18.086Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_cat_2254.mp4",
-      "caption_id": "cap_095",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629668570_d74wg",
-      "page_id": "969864446213380",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-14T04:14:28.570Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_cat_2254.mp4",
-      "caption_id": "cap_043",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629681082_vk9cs",
-      "page_id": "1015641344967912",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-14T04:14:41.082Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_cat_2254.mp4",
-      "caption_id": "cap_010",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794629689594_fxh2d",
-      "page_id": "934176896453645",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-14T04:14:49.594Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_cat_2254.mp4",
-      "caption_id": "cap_054",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794630696954_yoasm",
-      "page_id": "1065551069968804",
-      "page_name": "Հետաքրքիր Պատմություններ",
-      "timestamp": "2026-11-14T04:31:36.954Z",
-      "fb_post_id": "122128471131212067",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630711231_8nqrl",
-      "page_id": "1261572070372241",
-      "page_name": "Block Puzzle: Block Royale",
-      "timestamp": "2026-11-14T04:31:51.231Z",
-      "fb_post_id": "122127086679444219",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630729186_ghikc",
-      "page_id": "1046502328538724",
-      "page_name": "Интересные истории",
-      "timestamp": "2026-11-14T04:32:09.186Z",
-      "fb_post_id": "122127609723169214",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630749545_fr3n5",
-      "page_id": "1081652578373833",
-      "page_name": "Sona Hovsepyan photography ",
-      "timestamp": "2026-11-14T04:32:29.545Z",
-      "fb_post_id": "122155899135349526",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630766890_0s2rl",
-      "page_id": "1007616745768998",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-14T04:32:46.890Z",
-      "fb_post_id": "122127720465268418",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630782560_t675t",
-      "page_id": "1025467117317668",
-      "page_name": "Интересные Новости",
-      "timestamp": "2026-11-14T04:33:02.560Z",
-      "fb_post_id": "122127675099167686",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630799266_74i78",
-      "page_id": "1010457232146746",
-      "page_name": "News USA",
-      "timestamp": "2026-11-14T04:33:19.266Z",
-      "fb_post_id": "122127808563288085",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630825895_h5nl9",
-      "page_id": "1044570355399595",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-14T04:33:45.894Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
-    },
-    {
-      "id": "post_1794630840723_kwkgs",
-      "page_id": "1063747036814448",
-      "page_name": "NewsFrance",
-      "timestamp": "2026-11-14T04:34:00.723Z",
-      "fb_post_id": "122129909648080168",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630871658_09ypk",
-      "page_id": "955889374282401",
-      "page_name": "News USA",
-      "timestamp": "2026-11-14T04:34:31.657Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
-    },
-    {
-      "id": "post_1794630886758_72ycr",
-      "page_id": "992311910635065",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-14T04:34:46.758Z",
-      "fb_post_id": "122131555251268497",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630903566_rxw8f",
-      "page_id": "980891351776683",
-      "page_name": "NewsFrance",
-      "timestamp": "2026-11-14T04:35:03.566Z",
-      "fb_post_id": "122131295042078584",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630917102_rh013",
-      "page_id": "967202876485164",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-14T04:35:17.102Z",
-      "fb_post_id": "122127303237260735",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630930939_dbc0d",
-      "page_id": "972279415972899",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-14T04:35:30.939Z",
-      "fb_post_id": "122127603812385906",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630944806_hbaww",
-      "page_id": "956483270889278",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-14T04:35:44.806Z",
-      "fb_post_id": "122129837247043695",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630961649_8qmin",
-      "page_id": "981754708359714",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-14T04:36:01.649Z",
-      "fb_post_id": "122135180552945990",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630976354_6tnw4",
-      "page_id": "1049972611526514",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-14T04:36:16.354Z",
-      "fb_post_id": "122127759963043940",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794630995230_oqgth",
-      "page_id": "1013596608500462",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-14T04:36:35.230Z",
-      "fb_post_id": "122130831897268855",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631013612_1lgd6",
-      "page_id": "986803337854211",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-14T04:36:53.612Z",
-      "fb_post_id": "122129443844559505",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631033653_18cs6",
-      "page_id": "1028439447014510",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-14T04:37:13.653Z",
-      "fb_post_id": "122126735049034189",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631052425_xmnnx",
-      "page_id": "999052209960184",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-14T04:37:32.425Z",
-      "fb_post_id": "122128402515287035",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631073007_jnvpn",
-      "page_id": "976336998902044",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-14T04:37:53.007Z",
-      "fb_post_id": "122125976643260223",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631088119_psm82",
-      "page_id": "1005746672623466",
-      "page_name": "News Germany",
-      "timestamp": "2026-11-14T04:38:08.119Z",
-      "fb_post_id": "122127733815281935",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631100332_o65nq",
-      "page_id": "1019171044609911",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-14T04:38:20.332Z",
-      "fb_post_id": "122128694301033095",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631114390_xnroq",
-      "page_id": "1003187416210293",
-      "page_name": "News World",
-      "timestamp": "2026-11-14T04:38:34.390Z",
-      "fb_post_id": "122125525713260114",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631127896_qgqgb",
-      "page_id": "971929612675846",
-      "page_name": "News Germany",
-      "timestamp": "2026-11-14T04:38:47.896Z",
-      "fb_post_id": "122126520213269025",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631142549_xvhc5",
-      "page_id": "1059370087250374",
-      "page_name": "Armenian News",
-      "timestamp": "2026-11-14T04:39:02.549Z",
-      "fb_post_id": "122128784619288131",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631157352_jcyg8",
-      "page_id": "1011810412013184",
-      "page_name": "News World",
-      "timestamp": "2026-11-14T04:39:17.352Z",
-      "fb_post_id": "122130309597284173",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631170656_zwke9",
-      "page_id": "932708589935603",
-      "page_name": "News UK",
-      "timestamp": "2026-11-14T04:39:30.656Z",
-      "fb_post_id": "122128003545044036",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631183755_fgg33",
-      "page_id": "934080953130911",
-      "page_name": "Armenian News",
-      "timestamp": "2026-11-14T04:39:43.755Z",
-      "fb_post_id": "122127456057245050",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631197009_ijyqr",
-      "page_id": "659612323900011",
-      "page_name": "Vova",
-      "timestamp": "2026-11-14T04:39:57.009Z",
-      "fb_post_id": "122199598712838593",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631211034_0g4g3",
-      "page_id": "1026560763869287",
-      "page_name": "News Uk",
-      "timestamp": "2026-11-14T04:40:11.034Z",
-      "fb_post_id": "122131278075240680",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631224589_q310a",
-      "page_id": "1001537396372542",
-      "page_name": "Shoply Deals",
-      "timestamp": "2026-11-14T04:40:24.589Z",
-      "fb_post_id": "122131743927262849",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631239461_jyvu3",
-      "page_id": "109018824655538",
-      "page_name": "St_family_shop",
-      "timestamp": "2026-11-14T04:40:39.461Z",
-      "fb_post_id": "1477164434520178",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631259104_n5pun",
-      "page_id": "1733439930249579",
-      "page_name": "NL International",
-      "timestamp": "2026-11-14T04:40:59.104Z",
-      "fb_post_id": "1705142668223324",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631278965_ak3b6",
-      "page_id": "176102472989597",
-      "page_name": "Творческие идеи - Удобная жизнь",
-      "timestamp": "2026-11-14T04:41:18.965Z",
-      "fb_post_id": "1444730967833736",
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1794631292819_tlg38",
-      "page_id": "1010279908836025",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-14T04:41:32.819Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631303528_82ong",
-      "page_id": "941948625677476",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-14T04:41:43.528Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631315390_c456c",
-      "page_id": "1023729887487860",
-      "page_name": "News USA",
-      "timestamp": "2026-11-14T04:41:55.390Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631330197_odgj8",
-      "page_id": "1015023978356570",
-      "page_name": "News  UK",
-      "timestamp": "2026-11-14T04:42:10.197Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631342901_skuhg",
-      "page_id": "967869283082164",
-      "page_name": "News Germany ",
-      "timestamp": "2026-11-14T04:42:22.901Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631354633_rmcvz",
-      "page_id": "1029051096955450",
-      "page_name": "newsFrance",
-      "timestamp": "2026-11-14T04:42:34.633Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631366379_9yc3r",
-      "page_id": "1041013719091165",
-      "page_name": "Armenian News",
-      "timestamp": "2026-11-14T04:42:46.379Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631376135_2axci",
-      "page_id": "1026989580492051",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-14T04:42:56.135Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631384787_odv24",
-      "page_id": "1003689749492949",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-14T04:43:04.787Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631395495_kyt0t",
-      "page_id": "906871965852313",
-      "page_name": "Shoply Deals",
-      "timestamp": "2026-11-14T04:43:15.495Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631404237_zgz3h",
-      "page_id": "898082573399487",
-      "page_name": "Shoply Deals",
-      "timestamp": "2026-11-14T04:43:24.237Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631417941_5s2pn",
-      "page_id": "994685927058225",
-      "page_name": "News World",
-      "timestamp": "2026-11-14T04:43:37.941Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631431763_fqhb8",
-      "page_id": "969864446213380",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-14T04:43:51.763Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631442486_4dq9s",
-      "page_id": "1015641344967912",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-14T04:44:02.486Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1794631458174_vznut",
-      "page_id": "934176896453645",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-14T04:44:18.174Z",
-      "fb_post_id": null,
-      "media_filename": "room13_day4_thumbnail.png",
-      "caption_id": "room13_day4",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
     {
       "id": "post_1794632512011_ry8pd",
       "page_id": "1065551069968804",
@@ -779375,8 +778253,360 @@
       "caption_id": "cap_089",
       "status": "FAILED",
       "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1797220936354_eqsj1",
+      "page_id": "1065551069968804",
+      "page_name": "Հետաքրքիր Պատմություններ",
+      "timestamp": "2026-12-14T04:02:16.354Z",
+      "fb_post_id": "1212147064760719",
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_093",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1797221050738_tgirx",
+      "page_id": "1261572070372241",
+      "page_name": "Block Puzzle: Block Royale",
+      "timestamp": "2026-12-14T04:04:10.738Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_071",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221166955_imdsk",
+      "page_id": "1046502328538724",
+      "page_name": "Интересные истории",
+      "timestamp": "2026-12-14T04:06:06.954Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2224.mp4",
+      "caption_id": "cap_046",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221276235_xrk8g",
+      "page_id": "1081652578373833",
+      "page_name": "Sona Hovsepyan photography ",
+      "timestamp": "2026-12-14T04:07:56.235Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_003",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221390507_jpgw1",
+      "page_id": "1007616745768998",
+      "page_name": "Life Story",
+      "timestamp": "2026-12-14T04:09:50.507Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2224.mp4",
+      "caption_id": "cap_082",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221501199_8a8ph",
+      "page_id": "1025467117317668",
+      "page_name": "Интересные Новости",
+      "timestamp": "2026-12-14T04:11:41.199Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_008",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221614835_8bnn9",
+      "page_id": "1010457232146746",
+      "page_name": "News USA",
+      "timestamp": "2026-12-14T04:13:34.835Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_016",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221726336_ij73m",
+      "page_id": "1044570355399595",
+      "page_name": "Life Story",
+      "timestamp": "2026-12-14T04:15:26.336Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_cat_2223.mp4",
+      "caption_id": "cap_081",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221836934_sws82",
+      "page_id": "1063747036814448",
+      "page_name": "NewsFrance",
+      "timestamp": "2026-12-14T04:17:16.934Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_031",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797221953192_ib7qa",
+      "page_id": "955889374282401",
+      "page_name": "News USA",
+      "timestamp": "2026-12-14T04:19:13.192Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_cat_2223.mp4",
+      "caption_id": "cap_087",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222062790_460z5",
+      "page_id": "992311910635065",
+      "page_name": "Techno News",
+      "timestamp": "2026-12-14T04:21:02.790Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_067",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222177149_6mbiw",
+      "page_id": "980891351776683",
+      "page_name": "NewsFrance",
+      "timestamp": "2026-12-14T04:22:57.149Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_084",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222289566_wk6th",
+      "page_id": "967202876485164",
+      "page_name": "Finance News",
+      "timestamp": "2026-12-14T04:24:49.566Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_001",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222402141_oip5d",
+      "page_id": "972279415972899",
+      "page_name": "Techno News",
+      "timestamp": "2026-12-14T04:26:42.141Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_012",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222511378_oyblc",
+      "page_id": "956483270889278",
+      "page_name": "Sports News",
+      "timestamp": "2026-12-14T04:28:31.378Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_005",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222621825_kib0o",
+      "page_id": "981754708359714",
+      "page_name": "Finance News",
+      "timestamp": "2026-12-14T04:30:21.825Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_056",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222731425_52xfm",
+      "page_id": "1049972611526514",
+      "page_name": "Arm News",
+      "timestamp": "2026-12-14T04:32:11.425Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_090",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222840765_pqaos",
+      "page_id": "1013596608500462",
+      "page_name": "Sports News",
+      "timestamp": "2026-12-14T04:34:00.765Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_063",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797222953095_2k6so",
+      "page_id": "986803337854211",
+      "page_name": "Новости Армении",
+      "timestamp": "2026-12-14T04:35:53.095Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_046",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223062528_cy8df",
+      "page_id": "1028439447014510",
+      "page_name": "Arm News",
+      "timestamp": "2026-12-14T04:37:42.528Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_083",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223178016_1qnxv",
+      "page_id": "999052209960184",
+      "page_name": "World News Politic",
+      "timestamp": "2026-12-14T04:39:38.016Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_075",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223288488_p22u0",
+      "page_id": "976336998902044",
+      "page_name": "Новости Армении",
+      "timestamp": "2026-12-14T04:41:28.488Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_034",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223404742_3yta6",
+      "page_id": "1005746672623466",
+      "page_name": "News Germany",
+      "timestamp": "2026-12-14T04:43:24.742Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_072",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223515226_qc9tb",
+      "page_id": "1019171044609911",
+      "page_name": "World News Politic",
+      "timestamp": "2026-12-14T04:45:15.226Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_059",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223630705_d835g",
+      "page_id": "1003187416210293",
+      "page_name": "News World",
+      "timestamp": "2026-12-14T04:47:10.705Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2229.mp4",
+      "caption_id": "cap_092",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223743978_3y04v",
+      "page_id": "971929612675846",
+      "page_name": "News Germany",
+      "timestamp": "2026-12-14T04:49:03.978Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_007",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223852488_d06ss",
+      "page_id": "1059370087250374",
+      "page_name": "Armenian News",
+      "timestamp": "2026-12-14T04:50:52.488Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_085",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797223963847_q4roj",
+      "page_id": "1011810412013184",
+      "page_name": "News World",
+      "timestamp": "2026-12-14T04:52:43.847Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_027",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797224079299_1w4p7",
+      "page_id": "932708589935603",
+      "page_name": "News UK",
+      "timestamp": "2026-12-14T04:54:39.299Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_038",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797224195415_4bgza",
+      "page_id": "934080953130911",
+      "page_name": "Armenian News",
+      "timestamp": "2026-12-14T04:56:35.415Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_060",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797224305562_orrut",
+      "page_id": "659612323900011",
+      "page_name": "Vova",
+      "timestamp": "2026-12-14T04:58:25.562Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_090",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
+    },
+    {
+      "id": "post_1797224416969_v0lsa",
+      "page_id": "1026560763869287",
+      "page_name": "News Uk",
+      "timestamp": "2026-12-14T05:00:16.969Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_054",
+      "status": "FAILED",
+      "error": "Meta Error (1): An unknown error occurred"
     }
   ],
-  "last_active_game": "game1",
-  "room13RunCounter": 4030
+  "last_active_game": "game2",
+  "room13RunCounter": 4031
 }
