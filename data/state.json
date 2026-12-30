@@ -4,29 +4,29 @@
       "page_id": "1065551069968804",
       "page_name": "Հետաքրքիր Պատմություններ",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:33:21.090Z",
-      "last_media_id": "flappy_ad_otter_2310.mp4",
-      "last_caption_id": "cap_054",
-      "last_success_at": "2026-12-30T20:33:21.090Z",
+      "last_post_at": "2026-12-30T21:03:25.922Z",
+      "last_media_id": "block_puzzle_ad_dog_2224.mp4",
+      "last_caption_id": "cap_066",
+      "last_success_at": "2026-12-30T21:03:25.922Z",
       "last_error": null,
-      "total_posts": 4824,
-      "last_game": "game2",
+      "total_posts": 4825,
+      "last_game": "game1",
       "last_flappy_video": "flappy_ad_otter_2310.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
     },
     "1261572070372241": {
       "page_id": "1261572070372241",
       "page_name": "Block Puzzle: Block Royale",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:33:36.503Z",
-      "last_media_id": "flappy_ad_capybara_2308.mp4",
-      "last_caption_id": "cap_025",
-      "last_success_at": "2026-12-30T20:33:36.503Z",
+      "last_post_at": "2026-12-30T21:03:40.704Z",
+      "last_media_id": "block_puzzle_ad_dog_2224.mp4",
+      "last_caption_id": "cap_026",
+      "last_success_at": "2026-12-30T21:03:40.704Z",
       "last_error": null,
-      "total_posts": 4825,
-      "last_game": "game2",
+      "total_posts": 4826,
+      "last_game": "game1",
       "last_flappy_video": "flappy_ad_capybara_2308.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
     },
     "1010279908836025": {
       "page_id": "1010279908836025",
@@ -38,7 +38,7 @@
       "last_success_at": null,
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 0,
-      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1046502328538724": {
       "page_id": "1046502328538724",
@@ -80,7 +80,7 @@
       "total_posts": 106,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "1007616745768998": {
       "page_id": "1007616745768998",
@@ -122,7 +122,7 @@
       "total_posts": 106,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "1010457232146746": {
       "page_id": "1010457232146746",
@@ -148,7 +148,7 @@
       "last_success_at": null,
       "last_error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям.",
       "total_posts": 0,
-      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "1015023978356570": {
       "page_id": "1015023978356570",
@@ -162,7 +162,7 @@
       "total_posts": 104,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
+      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
     },
     "1063747036814448": {
       "page_id": "1063747036814448",
@@ -188,7 +188,7 @@
       "last_success_at": null,
       "last_error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям.",
       "total_posts": 0,
-      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "967869283082164": {
       "page_id": "967869283082164",
@@ -202,7 +202,7 @@
       "total_posts": 104,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
+      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
     },
     "992311910635065": {
       "page_id": "992311910635065",
@@ -244,7 +244,7 @@
       "total_posts": 104,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
+      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
     },
     "967202876485164": {
       "page_id": "967202876485164",
@@ -285,7 +285,7 @@
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 103,
       "last_game": "game1",
-      "last_flappy_video": "flappy_ad_dog_2253.mp4",
+      "last_flappy_video": "flappy_ad_otter_2310.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "956483270889278": {
@@ -327,7 +327,7 @@
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 103,
       "last_game": "game1",
-      "last_flappy_video": "flappy_ad_dog_2253.mp4",
+      "last_flappy_video": "flappy_ad_otter_2310.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1049972611526514": {
@@ -370,7 +370,7 @@
       "total_posts": 103,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "986803337854211": {
       "page_id": "986803337854211",
@@ -410,7 +410,7 @@
       "last_success_at": null,
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 0,
-      "last_puzzle_video": "block_puzzle_ad_dog_2224.mp4"
+      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
     },
     "999052209960184": {
       "page_id": "999052209960184",
@@ -452,7 +452,7 @@
       "total_posts": 103,
       "last_game": "game2",
       "last_flappy_video": "flappy_ad_parrot_2258.mp4",
-      "last_puzzle_video": "block_puzzle_ad_cat_2223.mp4"
+      "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "1005746672623466": {
       "page_id": "1005746672623466",
@@ -493,7 +493,7 @@
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 102,
       "last_game": "game1",
-      "last_flappy_video": "flappy_ad_dog_2253.mp4",
+      "last_flappy_video": "flappy_ad_otter_2310.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1003187416210293": {
@@ -535,7 +535,7 @@
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 102,
       "last_game": "game1",
-      "last_flappy_video": "flappy_ad_dog_2253.mp4",
+      "last_flappy_video": "flappy_ad_otter_2310.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "1059370087250374": {
@@ -577,7 +577,7 @@
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 102,
       "last_game": "game1",
-      "last_flappy_video": "flappy_ad_dog_2253.mp4",
+      "last_flappy_video": "flappy_ad_otter_2310.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "932708589935603": {
@@ -619,7 +619,7 @@
       "last_error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible.",
       "total_posts": 102,
       "last_game": "game1",
-      "last_flappy_video": "flappy_ad_dog_2253.mp4",
+      "last_flappy_video": "flappy_ad_otter_2310.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2229.mp4"
     },
     "659612323900011": {
@@ -640,327 +640,74 @@
       "page_id": "1026560763869287",
       "page_name": "News Uk",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:12:06.924Z",
-      "last_media_id": "block_puzzle_ad_dog_2232.mp4",
-      "last_caption_id": "cap_075",
-      "last_success_at": "2026-12-30T20:12:06.924Z",
+      "last_post_at": "2026-12-30T21:05:03.190Z",
+      "last_media_id": "flappy_ad_parrot_2258.mp4",
+      "last_caption_id": "cap_026",
+      "last_success_at": "2026-12-30T21:05:03.190Z",
       "last_error": null,
-      "total_posts": 4819,
-      "last_game": "game1",
-      "last_flappy_video": "flappy_ad_raccoon_2259.mp4",
+      "total_posts": 4820,
+      "last_game": "game2",
+      "last_flappy_video": "flappy_ad_parrot_2258.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2232.mp4"
     },
     "1001537396372542": {
       "page_id": "1001537396372542",
       "page_name": "Shoply Deals",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:12:24.505Z",
-      "last_media_id": "block_puzzle_ad_dog_2223.mp4",
-      "last_caption_id": "cap_021",
-      "last_success_at": "2026-12-30T20:12:24.505Z",
+      "last_post_at": "2026-12-30T21:05:19.877Z",
+      "last_media_id": "flappy_ad_parrot_2258.mp4",
+      "last_caption_id": "cap_086",
+      "last_success_at": "2026-12-30T21:05:19.877Z",
       "last_error": null,
-      "total_posts": 4818,
-      "last_game": "game1",
-      "last_flappy_video": "flappy_ad_raccoon_2259.mp4",
+      "total_posts": 4819,
+      "last_game": "game2",
+      "last_flappy_video": "flappy_ad_parrot_2258.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "109018824655538": {
       "page_id": "109018824655538",
       "page_name": "St_family_shop",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:12:39.903Z",
-      "last_media_id": "block_puzzle_ad_dog_2223.mp4",
-      "last_caption_id": "cap_081",
-      "last_success_at": "2026-12-30T20:12:39.903Z",
+      "last_post_at": "2026-12-30T21:05:33.640Z",
+      "last_media_id": "flappy_ad_parrot_2258.mp4",
+      "last_caption_id": "cap_095",
+      "last_success_at": "2026-12-30T21:05:33.640Z",
       "last_error": null,
-      "total_posts": 4818,
-      "last_game": "game1",
-      "last_flappy_video": "flappy_ad_raccoon_2259.mp4",
+      "total_posts": 4819,
+      "last_game": "game2",
+      "last_flappy_video": "flappy_ad_parrot_2258.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "1733439930249579": {
       "page_id": "1733439930249579",
       "page_name": "NL International",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:12:53.682Z",
-      "last_media_id": "block_puzzle_ad_dog_2223.mp4",
-      "last_caption_id": "cap_030",
-      "last_success_at": "2026-12-30T20:12:53.682Z",
+      "last_post_at": "2026-12-30T21:05:48.243Z",
+      "last_media_id": "flappy_ad_parrot_2258.mp4",
+      "last_caption_id": "cap_048",
+      "last_success_at": "2026-12-30T21:05:48.243Z",
       "last_error": null,
-      "total_posts": 4818,
-      "last_game": "game1",
-      "last_flappy_video": "flappy_ad_raccoon_2259.mp4",
+      "total_posts": 4819,
+      "last_game": "game2",
+      "last_flappy_video": "flappy_ad_parrot_2258.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     },
     "176102472989597": {
       "page_id": "176102472989597",
       "page_name": "Творческие идеи - Удобная жизнь",
       "enabled": true,
-      "last_post_at": "2026-12-30T20:13:08.456Z",
-      "last_media_id": "block_puzzle_ad_dog_2223.mp4",
-      "last_caption_id": "cap_049",
-      "last_success_at": "2026-12-30T20:13:08.456Z",
+      "last_post_at": "2026-12-30T21:06:05.587Z",
+      "last_media_id": "flappy_ad_parrot_2258.mp4",
+      "last_caption_id": "cap_024",
+      "last_success_at": "2026-12-30T21:06:05.587Z",
       "last_error": null,
-      "total_posts": 4818,
-      "last_game": "game1",
-      "last_flappy_video": "flappy_ad_raccoon_2259.mp4",
+      "total_posts": 4819,
+      "last_game": "game2",
+      "last_flappy_video": "flappy_ad_parrot_2258.mp4",
       "last_puzzle_video": "block_puzzle_ad_dog_2223.mp4"
     }
   },
   "history": [
-    {
-      "id": "post_1796071516054_3ipsx",
-      "page_id": "934176896453645",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-30T20:45:16.054Z",
-      "fb_post_id": null,
-      "media_filename": "flappy_ad_otter_2310.mp4",
-      "caption_id": "cap_064",
-      "status": "FAILED",
-      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
-    },
-    {
-      "id": "post_1796072531406_17t75",
-      "page_id": "1065551069968804",
-      "page_name": "Հետաքրքիր Պատմություններ",
-      "timestamp": "2026-11-30T21:02:11.406Z",
-      "fb_post_id": "1845777369957575",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_030",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072550282_c47qs",
-      "page_id": "1261572070372241",
-      "page_name": "Block Puzzle: Block Royale",
-      "timestamp": "2026-11-30T21:02:30.282Z",
-      "fb_post_id": "2063284067671863",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_040",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072571708_m2me0",
-      "page_id": "1046502328538724",
-      "page_name": "Интересные истории",
-      "timestamp": "2026-11-30T21:02:51.708Z",
-      "fb_post_id": "29235985932696016",
-      "media_filename": "block_puzzle_ad_dog_2223.mp4",
-      "caption_id": "cap_085",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072590290_nbxv9",
-      "page_id": "1081652578373833",
-      "page_name": "Sona Hovsepyan photography ",
-      "timestamp": "2026-11-30T21:03:10.290Z",
-      "fb_post_id": "1694280758975104",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_086",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072607988_zjw3j",
-      "page_id": "1007616745768998",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-30T21:03:27.988Z",
-      "fb_post_id": "1646814442944750",
-      "media_filename": "block_puzzle_ad_dog_2223.mp4",
-      "caption_id": "cap_033",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072626732_1rwmb",
-      "page_id": "1025467117317668",
-      "page_name": "Интересные Новости",
-      "timestamp": "2026-11-30T21:03:46.732Z",
-      "fb_post_id": "2238808976703291",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_010",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072644124_vcf3b",
-      "page_id": "1010457232146746",
-      "page_name": "News USA",
-      "timestamp": "2026-11-30T21:04:04.124Z",
-      "fb_post_id": "2480054812829891",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_014",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072681690_5ahco",
-      "page_id": "1044570355399595",
-      "page_name": "Life Story",
-      "timestamp": "2026-11-30T21:04:41.690Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2229.mp4",
-      "caption_id": "cap_075",
-      "status": "FAILED",
-      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
-    },
-    {
-      "id": "post_1796072701139_sslhu",
-      "page_id": "1063747036814448",
-      "page_name": "NewsFrance",
-      "timestamp": "2026-11-30T21:05:01.139Z",
-      "fb_post_id": "1165660959281003",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_040",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072738312_ffpba",
-      "page_id": "955889374282401",
-      "page_name": "News USA",
-      "timestamp": "2026-11-30T21:05:38.312Z",
-      "fb_post_id": null,
-      "media_filename": "block_puzzle_ad_dog_2229.mp4",
-      "caption_id": "cap_061",
-      "status": "FAILED",
-      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
-    },
-    {
-      "id": "post_1796072758074_a6ise",
-      "page_id": "992311910635065",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-30T21:05:58.074Z",
-      "fb_post_id": "1871338630729130",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_041",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072773439_egcsk",
-      "page_id": "980891351776683",
-      "page_name": "NewsFrance",
-      "timestamp": "2026-11-30T21:06:13.439Z",
-      "fb_post_id": "1077687711993302",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_096",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072788868_fcpny",
-      "page_id": "967202876485164",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-30T21:06:28.868Z",
-      "fb_post_id": "1670989384486243",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_055",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072805897_bzhor",
-      "page_id": "972279415972899",
-      "page_name": "Techno News",
-      "timestamp": "2026-11-30T21:06:45.897Z",
-      "fb_post_id": "2244423612835505",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_097",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072823247_df536",
-      "page_id": "956483270889278",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-30T21:07:03.247Z",
-      "fb_post_id": "1196995589320761",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_009",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072841508_pqxva",
-      "page_id": "981754708359714",
-      "page_name": "Finance News",
-      "timestamp": "2026-11-30T21:07:21.508Z",
-      "fb_post_id": "1005013608821206",
-      "media_filename": "block_puzzle_ad_dog_2224.mp4",
-      "caption_id": "cap_074",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072862946_4k8z6",
-      "page_id": "1049972611526514",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-30T21:07:42.946Z",
-      "fb_post_id": "1925420082200870",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_012",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072877935_s15e2",
-      "page_id": "1013596608500462",
-      "page_name": "Sports News",
-      "timestamp": "2026-11-30T21:07:57.935Z",
-      "fb_post_id": "2601189603699859",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_065",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072896796_voh32",
-      "page_id": "986803337854211",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-30T21:08:16.796Z",
-      "fb_post_id": "1862509771660502",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_006",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072911190_3l3yw",
-      "page_id": "1028439447014510",
-      "page_name": "Arm News",
-      "timestamp": "2026-11-30T21:08:31.190Z",
-      "fb_post_id": "1127054070134559",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_039",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072926186_4khzw",
-      "page_id": "999052209960184",
-      "page_name": "World News Politic",
-      "timestamp": "2026-11-30T21:08:46.186Z",
-      "fb_post_id": "1675382737421782",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_081",
-      "status": "SUCCESS",
-      "error": null
-    },
-    {
-      "id": "post_1796072942621_plice",
-      "page_id": "976336998902044",
-      "page_name": "Новости Армении",
-      "timestamp": "2026-11-30T21:09:02.621Z",
-      "fb_post_id": "28529338760072434",
-      "media_filename": "block_puzzle_ad_cat_2223.mp4",
-      "caption_id": "cap_025",
-      "status": "SUCCESS",
-      "error": null
-    },
     {
       "id": "post_1796072961433_myf8h",
       "page_id": "1005746672623466",
@@ -770146,8 +769893,272 @@
       "caption_id": "cap_041",
       "status": "FAILED",
       "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664605922_cogcp",
+      "page_id": "1065551069968804",
+      "page_name": "Հետաքրքիր Պատմություններ",
+      "timestamp": "2026-12-30T21:03:25.922Z",
+      "fb_post_id": "1190965896755084",
+      "media_filename": "block_puzzle_ad_dog_2224.mp4",
+      "caption_id": "cap_066",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664620704_frao2",
+      "page_id": "1261572070372241",
+      "page_name": "Block Puzzle: Block Royale",
+      "timestamp": "2026-12-30T21:03:40.704Z",
+      "fb_post_id": "2505330313536660",
+      "media_filename": "block_puzzle_ad_dog_2224.mp4",
+      "caption_id": "cap_026",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664649783_xzmcf",
+      "page_id": "1044570355399595",
+      "page_name": "Life Story",
+      "timestamp": "2026-12-30T21:04:09.783Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2223.mp4",
+      "caption_id": "cap_094",
+      "status": "FAILED",
+      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
+    },
+    {
+      "id": "post_1798664685795_f5v8k",
+      "page_id": "955889374282401",
+      "page_name": "News USA",
+      "timestamp": "2026-12-30T21:04:45.795Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2223.mp4",
+      "caption_id": "cap_010",
+      "status": "FAILED",
+      "error": "Meta Error (368): Подтвердите личность, прежде чем размещать публикации от имени этой Страницы. Откройте приложение Facebook на телефоне и следуйте инструкциям."
+    },
+    {
+      "id": "post_1798664703190_1psu4",
+      "page_id": "1026560763869287",
+      "page_name": "News Uk",
+      "timestamp": "2026-12-30T21:05:03.190Z",
+      "fb_post_id": "1760772545410485",
+      "media_filename": "flappy_ad_parrot_2258.mp4",
+      "caption_id": "cap_026",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664719877_fg92h",
+      "page_id": "1001537396372542",
+      "page_name": "Shoply Deals",
+      "timestamp": "2026-12-30T21:05:19.877Z",
+      "fb_post_id": "1527607425952253",
+      "media_filename": "flappy_ad_parrot_2258.mp4",
+      "caption_id": "cap_086",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664733640_81rqp",
+      "page_id": "109018824655538",
+      "page_name": "St_family_shop",
+      "timestamp": "2026-12-30T21:05:33.640Z",
+      "fb_post_id": "2447170039456412",
+      "media_filename": "flappy_ad_parrot_2258.mp4",
+      "caption_id": "cap_095",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664748243_n3yqa",
+      "page_id": "1733439930249579",
+      "page_name": "NL International",
+      "timestamp": "2026-12-30T21:05:48.243Z",
+      "fb_post_id": "1188175613603318",
+      "media_filename": "flappy_ad_parrot_2258.mp4",
+      "caption_id": "cap_048",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664765587_kx00u",
+      "page_id": "176102472989597",
+      "page_name": "Творческие идеи - Удобная жизнь",
+      "timestamp": "2026-12-30T21:06:05.587Z",
+      "fb_post_id": "2191297078443220",
+      "media_filename": "flappy_ad_parrot_2258.mp4",
+      "caption_id": "cap_024",
+      "status": "SUCCESS",
+      "error": null
+    },
+    {
+      "id": "post_1798664781914_6a4x1",
+      "page_id": "1010279908836025",
+      "page_name": "Life Story",
+      "timestamp": "2026-12-30T21:06:21.914Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2232.mp4",
+      "caption_id": "cap_088",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664793237_l94j7",
+      "page_id": "941948625677476",
+      "page_name": "World News Politic",
+      "timestamp": "2026-12-30T21:06:33.237Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2223.mp4",
+      "caption_id": "cap_091",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664807565_cn5cr",
+      "page_id": "1023729887487860",
+      "page_name": "News USA",
+      "timestamp": "2026-12-30T21:06:47.565Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2223.mp4",
+      "caption_id": "cap_084",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664822909_hho4p",
+      "page_id": "1015023978356570",
+      "page_name": "News  UK",
+      "timestamp": "2026-12-30T21:07:02.909Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_cat_2223.mp4",
+      "caption_id": "cap_027",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664834273_knviy",
+      "page_id": "967869283082164",
+      "page_name": "News Germany ",
+      "timestamp": "2026-12-30T21:07:14.273Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_cat_2223.mp4",
+      "caption_id": "cap_018",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664844585_u7erl",
+      "page_id": "1029051096955450",
+      "page_name": "newsFrance",
+      "timestamp": "2026-12-30T21:07:24.585Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_cat_2223.mp4",
+      "caption_id": "cap_052",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664856877_o35kw",
+      "page_id": "1041013719091165",
+      "page_name": "Armenian News",
+      "timestamp": "2026-12-30T21:07:36.877Z",
+      "fb_post_id": null,
+      "media_filename": "flappy_ad_otter_2310.mp4",
+      "caption_id": "cap_033",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664867172_4zvh4",
+      "page_id": "1026989580492051",
+      "page_name": "Новости Армении",
+      "timestamp": "2026-12-30T21:07:47.172Z",
+      "fb_post_id": null,
+      "media_filename": "flappy_ad_otter_2310.mp4",
+      "caption_id": "cap_004",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664879507_xgkfw",
+      "page_id": "1003689749492949",
+      "page_name": "Arm News",
+      "timestamp": "2026-12-30T21:07:59.507Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2223.mp4",
+      "caption_id": "cap_020",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664889917_5472t",
+      "page_id": "906871965852313",
+      "page_name": "Shoply Deals",
+      "timestamp": "2026-12-30T21:08:09.917Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_cat_2223.mp4",
+      "caption_id": "cap_093",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664899201_cqiym",
+      "page_id": "898082573399487",
+      "page_name": "Shoply Deals",
+      "timestamp": "2026-12-30T21:08:19.201Z",
+      "fb_post_id": null,
+      "media_filename": "block_puzzle_ad_dog_2223.mp4",
+      "caption_id": "cap_085",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664908496_9juna",
+      "page_id": "994685927058225",
+      "page_name": "News World",
+      "timestamp": "2026-12-30T21:08:28.496Z",
+      "fb_post_id": null,
+      "media_filename": "flappy_ad_otter_2310.mp4",
+      "caption_id": "cap_044",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664919797_1ebj6",
+      "page_id": "969864446213380",
+      "page_name": "Finance News",
+      "timestamp": "2026-12-30T21:08:39.797Z",
+      "fb_post_id": null,
+      "media_filename": "flappy_ad_otter_2310.mp4",
+      "caption_id": "cap_094",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664933153_of431",
+      "page_id": "1015641344967912",
+      "page_name": "Sports News",
+      "timestamp": "2026-12-30T21:08:53.153Z",
+      "fb_post_id": null,
+      "media_filename": "flappy_ad_otter_2310.mp4",
+      "caption_id": "cap_002",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
+    },
+    {
+      "id": "post_1798664947451_sdlkn",
+      "page_id": "934176896453645",
+      "page_name": "Techno News",
+      "timestamp": "2026-12-30T21:09:07.451Z",
+      "fb_post_id": null,
+      "media_filename": "flappy_ad_otter_2310.mp4",
+      "caption_id": "cap_039",
+      "status": "FAILED",
+      "error": "Meta Token Expiry/Logout (190): This Page access token belongs to a Page that is not accessible."
     }
   ],
-  "last_active_game": "game1",
-  "room13RunCounter": 4798
+  "last_active_game": "game2",
+  "room13RunCounter": 4799
 }
